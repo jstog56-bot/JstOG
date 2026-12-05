@@ -1,0 +1,13 @@
+{
+  "name": "jstog",
+  "owner": { "name": "JstOG" },
+  "metadata": { "description": "JstOG Brand plugins for Claude Code." },
+  "plugins": [
+    {
+      "name": "jstog-brand",
+      "source": "./plugins/jstog-brand",
+      "description": "Applies the JstOG brand (colors, type, spacing, voice and reporting rules) to pages, reports and docs Claude makes.",
+      "version": "0.1.0"
+    }
+  ]
+}
