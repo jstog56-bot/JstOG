@@ -6,8 +6,8 @@
     {
       "name": "jstog-brand",
       "source": "./plugins/jstog-brand",
-      "description": "Applies the JstOG brand (colors, type, spacing, voice and reporting rules) to pages, reports and docs Claude makes.",
-      "version": "0.1.0"
+      "description": "Applies the JstOG brand and money-first growth rules (offers, CTAs, posts, emails, hashtags, YouTube lead ideas) to everything Claude makes for JstOG.",
+      "version": "0.2.0"
     }
   ]
 }
