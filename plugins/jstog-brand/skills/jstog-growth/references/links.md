@@ -3,6 +3,9 @@
 Fill these in with your own verified links (rep / affiliate / entry pages).
 Claude uses only the links listed here and never guesses a URL.
 
+These are the standing CTAs. All other affiliate offers live in the rotating mall catalog:
+`../../jstog-affiliate-mall/references/offers.csv` (open it as a sheet to edit).
+
 | CTA | Link | Verified on | Notes |
 |---|---|---|---|
 | LegalShield | TODO: your LegalShield associate link | — | |

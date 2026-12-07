@@ -1,7 +1,7 @@
 {
   "name": "jstog-brand",
-  "version": "0.2.0",
-  "description": "Applies the JstOG brand and money-first growth rules (offers, CTAs, posts, emails, hashtags, YouTube lead ideas) to everything Claude makes for JstOG.",
+  "version": "0.3.0",
+  "description": "Applies the JstOG brand and money-first growth rules and a rotating affiliate mall (top-10 video research, offer placements, sponsor slots, CTAs, posts, emails, hashtags) to everything Claude makes for JstOG.",
   "author": { "name": "JstOG" },
   "keywords": ["brand", "design-system", "reports", "jstog"]
 }
